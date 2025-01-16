@@ -1,0 +1,165 @@
+* Supported Devices
+
+The following list will show the devices which are tested with IOIO in a alphabetic order. This page is related to the following site: 
+[[https://groups.google.com/forum/#!topic/ioio-users/pW0wlUQnlUI][Which devices support IOIO? Please help us make a list!]]
+
+For a quick test of your phone, you can use the [[https://play.google.com/store/apps/details?id=ioio.example.ioiohardwaretester][IOIO Hardware Tester]]  app with feedback functionality.
+
+** Tested Devices
+
+*** Acer
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Acer Iconia Tab A100|3.2.1|3.03|3.23|yes|yes||
+
+*** algoPad
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|algoPad M80 Plus|4.0.3|3.04|3.24|yes|yes||
+
+*** Alacatel
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|ALCATEL ONE TOUCH 918D|2.3.6|3.01|3.23|yes|?||
+|ALCATEL ONE TOUCH 995 GSM|2.3.6|3.01|3.23|yes|?||
+
+*** Asus
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Asus Transformer TF201|4.0.3|3.01|3.11|yes|yes|USB works through ASUS charge connector only|
+
+*** Coby
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Kiros MID7024|2.3.3|3.01|3.11|yes|no|no internal BT adaptor|
+
+*** Google
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Google Nexus One|2.3.6|3.03|3.23|yes|yes||
+|Google Nexus S|2.3.6, 4.0.3, 4.1.1|All|All|yes|yes||
+|Google Galaxy Nexus|4.0.4, 4.1.1|3.01, 3.03|3.23|yes|yes||
+|Google Nexus 7|4.1.1|3.01, 3.03|3.23|yes|yes|May have to disable USB Debugging then reenable while IOIO connected to get USB connectivity|
+
+*** HTC
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|HTC Amaze 4G|2.3.4|?|?|yes|yes||
+|HTC Desire HD|2.3.5|all|all|yes|no||
+|HTC Evo|2.3.3|?|?|yes|yes||	
+|HTC MyTouch 4G Slide|2.3.4|?|?|yes|yes||
+|HTC One S|4.0.3|3.03|3.23|yes|yes||
+|HTC One V|4.0.3|3.03|3.23|yes|yes||
+|HTC One X|4.0.3|3.03|3.23|yes|yes|~10s for BT connection needed|
+|HTC Rezound|2.3.4|?|?|yes|yes||
+|HTC Sensation 4G|2.3.4, 4.0.3|?|?|yes|yes||
+|HTC Vivid|2.3.4, 4.0.3|?|?|yes|yes||
+|HTC Wildfire S|2.3.5|3.03|3.24|yes|?||
+
+*** Huawei
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Huawei IDEOS X5|2.3.5|all|all|yes|yes||
+
+*** iRulu
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|AK311|4.2.2|4.00|5.02|yes|?||
+
+
+*** LG
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|LG Lucid|2.3.5, 2.3.6|?|?|yes|yes||		
+|LG Nitro HD|2.3.5|?|?|yes|yes||		
+|LG Spectrum 4G|2.3.5|?|?|yes|yes||
+|LG Optimus One P500|2.3.3|3.03|3.23|yes|yes||
+|LG Optimus Me P350 |2.3.3|all|all|yes|yes||
+
+*** Motorola
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Motorola DEFY|2.1, 2.3.6|3.03|3.23|yes|?||				
+|Motorola Droid|2.2.2|?|?|yes|?||				
+|Motorola Droid 2|2.2 CyanoMod 7.1|?|?|yes|?||
+|Motorola Droid 2 Global|2.3.4|3.01|3.23|yes|yes||
+|Motorola Droid 4|2.3.6|?|?|yes|yes||
+|Motorola Droid Bionic|2.3.4|?|?|yes|yes||	
+|Motorola Droid Bionic MAXX|2.3.5|?|?|yes|yes||	
+|Motorola Droid Razr|2.3.5|?|?|yes|yes||
+|Motorola Droid Razr MAXX|2.3.5|?|?|yes|yes||
+|Motorola Droid X|2.3.7 CyanoMod|?|?|yes|yes||
+|Motorola Droid X2|2.3.4|?|?|yes|yes||
+|Motorola Milestone|2.2.1|?|?|yes|?||	
+|Motorola Milestone 1|CyanoMod 7RC11|?|?|yes|?||
+|Motorola Photon 4G|2.3.4|?|?|yes|?||	
+|Motorola Xoom Tablet|3.1|?|?|yes|?||
+|Motorola XT615|2.3.7|3.03|3.23|yes|?||		
+|Motorola XYBOARD 10.1|3.2.2|?|?|yes|yes||
+|Motorola XYBOARD 8.2|3.2.2|?|?|yes|yes||
+
+*** OnePlus
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|OnePlus One|CyanogenMod 11.0|IOIO0400|IOIO0500|yes|?||
+
+*** Pantech
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Pantech Breakout|2.3.3|?|?|yes|yes||		
+|Pantech Burst|2.3.5|?|?|yes|yes||		
+|Pantech Burst Tablet|3.2.1|?|?|yes|yes||		
+|Pantech Rocket|2.3.4|?|?|yes|yes||
+
+*** Samsung
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Samsung Captivate Glide|2.3.6|?|?|yes|yes||
+|Samsung Droid Charge|2.3.6|3.03|3.23|yes|yes||
+|Samsung Galaxy Ace (GT-S5830)|2.3.5, 2.3.6|all|all|yes|yes||	
+|Samsung Galaxy Gio|2.3.6|all|all|yes|yes||
+|Samsung Galaxy Mini|2.3.4|All|All|yes|yes||
+|Samsung Galaxy Mini|2.2|All|All|yes|No|Hang when Connected via BT|
+|Samsung Galaxy Y|2.3.4|All|All|yes|yes||
+|Samsung Galaxy Note|2.3.6|?|?|yes|yes||
+|Samsung Galaxy Note N7000|4.0.3, 4.0.4|3.01|3.11|yes|?||
+|Samsung Galaxy S i9000|2.3.7|all|all|yes|yes||
+|Samsung Galaxy S II|2.3.5|?|?|yes|yes||
+|Samsung Galaxy S II (SCH-R760)|all|all|all|no|?|US Cellular variant. Acts as a [[https://groups.google.com/d/msg/ioio-users/AhgiJPdoK1E/NOGXWwV1f0kJ][USB host]].|
+|Samsung Galaxy S II Skyrocket|4.0.4|3.04|3.24|yes|yes||
+|Samsung Galaxy S III (GT-I9300)|4.0.4|3.00|3.10|yes|yes||
+|Samsung Galaxy S Blaze 4G|2.3.6|?|?|yes|yes||
+|Samsung Galaxy Tab|2.2|3.03|3.23|yes|no|no SPP support|
+|Samsung Galaxy Tab 2 (GT-P3100)|4.0.3|3.03|3.23|yes|yes||
+|Samsung Galaxy Tab 7.7|3.2|?|?|yes|yes||		
+|Samsung Galaxy Tab 8.9|3.2|?|?|yes|yes||
+|Samsung Galaxy W (SGH-T679M)|2.3.5|3.03|3.23|yes|yes||
+|Samsnug Galaxy Pro 10.1 (SM-T520)|4.4.2|IOIO0400|IOIO0500|yes|yes|
+|Samsung Stratosphere 4G|2.3.5|?|?|yes|yes||
+|Samsung Stealth V (SCH-I510)|2.3.6|3.03|3.23|yes|yes||
+|Samsung Rugby|2.3.6|?|?|yes|yes||
+
+*** Sony
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Sony Experia X8|2.3.7|3.01|3.11|yes|yes||					
+|Sony Ericsson Xperia Play 4G|2.3.3|?|?|yes|yes||			
+|Sony Ericsson Xperia X10|2.3.4, 4.x|?|?|yes|yes||
+|Sony Ericsson Xperia Arc S|2.3.4|?|?|yes|?||			
+|Sony Tablet S|3.2.1, 4.x|all|all|yes|yes||	
+
+*** Vodafone
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Vodafone 858|2.2.1|3.04|3.24|yes|?||
+
+
+*** Wellcom
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Wellcom A99|2.3.4|all|all|yes|yes||	
+|Wellcom A800|2.2|all|all|yes|yes||		
+
+*** Unknown Company
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|mk-802 mini PC|4.0.3|3.01|3.11|yes|no|no internal BT adaptor|	

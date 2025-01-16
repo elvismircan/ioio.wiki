@@ -1,0 +1,74 @@
+* Supported Bluetooth Dongles
+
+The following list will show which bluetooth dongles were tested and work with IOIO. For more information see [[/ytai/ioio/wiki/IOIO-Over-Bluetooth][IOIO Over Bluetooth]]
+
+For a quick test of your phone and bluetooth dongle, you can use the [[https://play.google.com/store/apps/details?id=ioio.example.ioiohardwaretester][IOIO Hardware Tester]] app with feedback functionality.
+
+** Supported Bluetooth Dongles
+|Bluetooth Dongle Address And Name|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Bootloader|IOIO Firmware|Comments|
+|---+---+-----|
+|Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|54-58m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.03|3.23|ceramic antenna|
+|Miniature Bluetooth Dongle V2.0 |[[http://www.seeedstudio.com/depot/bluetooth-usb-dongle-p-1254.html?cPath=178_181][Seeedstudio]]|12m|Several|2.2.x,2.3.x 4.x|3.03|3.23|Magic Dongle|
+|.... *00:15:83:3D:0A:57* .... Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/12092][DealExtreme]]|54-56m|Nexus One,Nexus S, Galaxy Nexus, HTC One S,HTC One X|2.3.6, 4.0.3|3.03|3.23|antenna is a fake|
+|Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/65631][DealExtreme]]|50m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.03|3.23|nice signal quality|
+|.... *00:15:83:15:A3:10* .... Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/24][DealExtreme]]|49m|Nexus One, Nexus S|2.3.6, 4.0.3|3.03|3.23|big latency at higher distance|
+|Bluetooth USB Dongle (Windows 7 Compatible)| [[http://www.inex.co.th/inexstore/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=433&category_id=25&keyword=Dongle&option=com_virtuemart&Itemid=11][Inex]]|30m|LG-P350, Samsung Galaxy Gio, Google Nexus S, Sony Tablet S|2.3.4, 3.2.1, 4.0.4|3.03|3.11, 3.23||
+|.... *00:1F:81:00:08:30* .... Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/11866][DealExtreme]]|12m|Nexus S|4.0.3|3.03|3.23|cheapest!|
+|.... *00:1F:81:00:08:30* .... Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/16229][DealExtreme]]|12m|Nexus S|4.0.3|3.03|3.23||
+|Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|12m|Nexus S|4.0.3|3.03|3.23||
+|Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/71248][DealExtreme]]|?|Xperia X8|2.3.7|3.01|3.11||
+|CSR V4.0|[[http://www.dx.com/p/bluetooth-v4-0-csr4-0-usb-dongle-adapter-black-207993][DealExtreme]]|not tested|HTC Evo Design 4G|4.0.3|5.0|5.03||
+|DYNAMODE MINI USB BLUETOOTH 100M BT-USB-M2|[[http://www.ebay.co.uk/itm/260963803691][Ebay]]|?|?|?|?|?||
+|PPA USB Bluetooth Adapter v2.0 + EDR |[[http://www.frys.com/product/5771862][FRYS]]|?|?|?|?|?||
+|Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|Nexus 5, Nexus 7, HTC One V|4.1.1,4.0.3|?|?||
+|.... *00:15:83:3D:0A:57* .... Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.01|3.11|Useful red LED|
+|.... *00:15:83:3D:0A:57* .... Generic USB 2.0 BT|[[http://www.ebay.de/itm/Bluetooth-Stick-Dongle-USB-2-0-100m-Reichweite-NEU-/170508370724#ht_2227wt_889][eBay]]|?|HTC One V|4.0.3|3.03|3.23|Useful red LED|
+|Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.03|3.23|Very old part, eos|
+|.... *00:1F:81:00:08:30* .... Mini Bluetooth 2.0 USB Dongle|[[http://www.banggood.com/Wholesale-Cute-Mini-Bluetooth-2_0-Usb-Dongle-3-Times-Faster-Adapter-p-38848.html][Banggood]]|?|Nexus One|2.3.6|3.03|3.23|antenna is a fake|
+|.... *00:15:83:3D:0A:57* .... Mini Bluetooth USB 2.0 Adapter V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-New-Mini-Bluetooth-Usb-2_0-Adapter-V2_0-Edr-Dongle-Wireless-Bluetooth-For-Pc-Computer-p-38118.html][Banggood]]|?|Nexus One|2.3.6|3.03|3.23||
+|.... *00:11:67:D6:2F:49* .... MINI USB Bluetooth 3.0+ HS Compliant Dongle|[[http://www.banggood.com/Wholesale-Mini-Usb-3_0-Bluetooth-V2_0-Edr-Dongle-Wireless-Adapter-p-28010.html][Banggood]]|?|Nexus One|2.3.6|3.03|3.23|blue LED|
+|.... *00:15:83:3D:0A:57* .... Bluetooth 2.0 USB Dongle|[[http://www.dealextreme.com/p/7][DealExtreme]]|?|Nexus One, HTC One X|2.3.6, 4.0.3|3.03|3.23|antenna is a fake|
+|.... *00:15:83:0C:BF:EB* .... Magic Dongle|?|?|Nexus Galaxy, Nexus 7|4.1.1|3.03|3.23|used in Droidalyzer and IOIO Mint|
+|.... *00:15:83:44:B9:E7* .... iConcepts v2.1 bluetooth adapter|Microcentet|?|Samsung Stealth V|2.36|3.03|3.23||
+|.... *00:11:67:D6:44:2B* .... |?|?|Droid 2 Global, Nexus 7|2.3.4, 4.1.1|3.01|3.23||
+|.... *00:1F:81:00:08:30* .... USB Bluetooth 2.0|[[http://www.dealextreme.com/p/754][DealExtreme]]|?|Nexus One|2.3.6|3.03|3.23||
+|.... *00:15:83:15:A3:10* .... Mini Mushroom Bluetooth Adapter|[[http://trendtech.tw/HTML%20Files/product4.htm][TrendTech]]|?|Galaxy Ace, Galaxy S III|2.3.3, 4.0.4|3.00|3.10||
+|.... *00:1F:81:00:08:30* .... Kingsmart BUD-07B (Bluetooth 2.0 + EDR Class 2)|[[http://www.amazon.com/BUD-07B-Micro-Bluetooth-Adapter-Class/dp/B0013L8APW/ref=sr_1_1?ie=UTF8&qid=1343888789&sr=8-1&keywords=bud-07b][Amazon]]|?|Galaxy S II Skyrocket|4.0.4|3.04|3.24||
+|.... *00:10:60:D1:13:8b* .... Billington |?|?|Huawei Ideos X3 (U8510), HTC Wildfire S (A510e)|2.3.5|3.03|3.24|Manufacturer Cambridge Silicon Radio Ltd.|
+|LogiLink Nano Bluetooth USB2.0 Adapter V2.1+EDR Class 2|[[http://www.conrad.de/ce/de/product/993921/LOGILINK-USB-20-BLUETOOTH-STICK-NANO/SHOP_AREA_37403][CONRAD]]|10m|Galaxy Pocket (GT-S5300) |2.3.6|3.03|3.26|Chipset Cambridge Silicon Radio Ltd.|
+|Sitecom USB micro adapter 2.1 version |Media Markt|10m|Galaxy Nexus |4.2.1|3.04|3.24||
+|Gromo Mini USB 2.0 Wireless Bluetooth Dongle|[[http://www.amazon.in/gp/product/B00HUN4KOC?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00&tag=webtoolandtec-21][Amazon]]|N.A.|ASUS Zenfone 2 with Macbook Pro|?|?|?|For users in India|
+Range testing conditions:
+- Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
+
+
+** Unsupported Bluetooth Dongles (Dongles that won't work)
+|Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Bootloader|IOIO Firmware|Comments|
+|---+---+-----|
+|ASUS USB-BT211 Mini Bluetooth Dongle|[[http://www.amazon.co.uk/Asus-USB-BT211-Mini-Bluetooth-Dongle/dp/B0033CA2XM][Amazon]]|N.A.|Nexus S|4.0.4|3.03|3.23||
+|Hama Class 1 Version 3.0 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Class-Version-Bluetooth-Adapter/dp/B003JY3TCU/ref=sr_1_1?ie=UTF8&qid=1341684934&sr=8-1][Amazon]]|N.A.|Nexus S|4.0.3|3.03|3.23||
+|Hama Class 1 Version 2.1 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Bluetooth-Adapter-Version-Class1/dp/B001NW4FDM/ref=sr_1_2?ie=UTF8&qid=1341684934&sr=8-2][Amazon]]|N.A.|Nexus S|4.0.3|3.03|3.23||
+|Belkin Bluetooth USB plus EDR Adapter, 100m range, v2.1|[[http://www.amazon.co.uk/Belkin-Bluetooth-plus-Adapter-range/dp/B001BRV7JE/ref=sr_1_fkmr0_1?ie=UTF8&qid=1341685357&sr=8-1-fkmr0][Amazon]]|N.A.|Nexus S|4.0.3|3.03|3.23||
+|LevelOne BlueCon MDU-0025USB Bluetooth 2.0 Class 1|[[http://www.amazon.co.uk/LevelOne-BlueCon-MDU-0025USB-Bluetooth-Adapter/dp/B000C0V5RK/ref=sr_1_1?s=computers&ie=UTF8&qid=1341685425&sr=1-1][Amazon]]|N.A.|Nexus S|4.0.3|3.03|3.23||
+|Gembird BTD-MINI2 mini Bluetooth Dongle (v.2.1, Class I)|[[http://www.amazon.co.uk/Gembird-BTD-MINI2-Mini-Bluetooth-Dongle/dp/B002DTRZY0/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1341685719&sr=1-1-catcorr][Amazon]]|N.A.|Nexus S|4.0.3|3.03|3.23||
+|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.miniinthebox.com/usb-bluetooth-adapter-with-antenna-class-1_p245161.html][MiniInTheBox]]|N.A.|Nexus S|4.0.3|3.03|3.23||
+|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.dealextreme.com/p/14484][DealExtreme]]|N.A.|Nexus One|2.3.6|3.03|3.23||
+|Tiny Bluetooth 2.0 Wireless Adapter Dongle|[[http://www.dealextreme.com/p/14255][DealExtreme]]|5m|Nexus S|4.0.3|3.03|3.23|Buggy|
+|mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.03|3.23|Buggy|
+|EDIMAX EB-MDC1 Class1 EDR V2.1 100m |[[http://www.edimax.com/en/produce_detail.php?pd_id=288&pl1_id=13&pl2_id=78][EDIMAX]]|N.A.|Galaxy S5300|2.3.6|3.03|3.24|Chipset Cambridge Silicon Radio Ltd.|
+|rocketfish Micro Bluetooth 2.1 EDR Adapter |[[http://compare.ebay.com/like/321015738173?var=lv&ltyp=AllFixedPriceItemTypes&var=sbar][ebay]]|N.A.|Galaxy S Captivate|2.3.3|3.04|3.24| |
+|Targus model: ACB10US1 |[[http://www.staples.com/Targus-USB-Bluetooth-Adapter/product_857876][Staples]]|N.A.|HTC Evo Design 4G & Asus laptop|4.03|3.03|default|Not visible to laptop either|
+|Satechi USB 4.0 Bluetooth Adapter for Windows XP/Vista/7/8 (32/64 compatible) |[[http://www.amazon.com/gp/product/B008BC1U4O][Amazon]]|N.A.|Nexus 5 & Macbook Pro Late 2013|6.01|4.00|5.06|Not visible to laptop either|
+
+
+
+
+
+
+
+
+
+
+
+
+## Unsupported Devices
